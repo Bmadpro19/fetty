@@ -134,6 +134,57 @@ footer{text-align:center;padding:0 15px 30px;color:#9d7e90;font-size:.82rem}
 .apology-card .apology-sign{font:italic 1.5rem Georgia,serif;color:#c52a68;text-align:right;margin:25px 0 0}
 .apology-heart{display:block;text-align:center;font-size:2.2rem;margin-top:18px;animation:beat 1.6s infinite}
 
+
+/* Romantic bottom announcement ticker - added without changing existing styles */
+.love-announcement{
+  position:relative;
+  margin:0;
+  padding:24px 0 28px;
+  overflow:hidden;
+  border-top:1px solid rgba(255,145,190,.24);
+  border-bottom:1px solid rgba(255,145,190,.24);
+  background:linear-gradient(110deg,rgba(72,16,48,.96),rgba(139,27,78,.96),rgba(55,15,45,.96));
+  box-shadow:0 -10px 35px rgba(255,65,135,.08),0 10px 35px rgba(0,0,0,.18);
+}
+.love-announcement-label{
+  display:block;
+  width:max-content;
+  margin:0 auto 13px;
+  padding:7px 18px;
+  border:1px solid rgba(255,190,215,.42);
+  border-radius:999px;
+  color:#ffe2ee;
+  background:rgba(255,255,255,.09);
+  font-size:.78rem;
+  font-weight:900;
+  letter-spacing:.2em;
+  text-shadow:0 0 16px rgba(255,140,190,.5);
+}
+.love-announcement-track{
+  display:flex;
+  width:max-content;
+  align-items:center;
+  animation:loveTicker 26s linear infinite;
+}
+.love-announcement-track span{
+  padding-right:52px;
+  color:#fff2f7;
+  font-size:clamp(.95rem,2.7vw,1.2rem);
+  font-weight:650;
+  letter-spacing:.025em;
+  text-shadow:0 2px 16px rgba(255,125,175,.32);
+  white-space:nowrap;
+}
+.love-announcement-track span b{color:#ffb6d1}
+@keyframes loveTicker{
+  from{transform:translateX(0)}
+  to{transform:translateX(-50%)}
+}
+@media(prefers-reduced-motion:reduce){
+  .love-announcement-track{animation:none!important}
+  .love-announcement-track span{white-space:normal}
+}
+
 </style>
 </head>
 <body>
@@ -264,6 +315,15 @@ footer{text-align:center;padding:0 15px 30px;color:#9d7e90;font-size:.82rem}
    </div>
   </section>
  </main>
+
+  <section class="love-announcement" aria-label="Ujumbe wa mwisho kwa Fatina">
+    <div class="love-announcement-label">SOMA HAPA : 💗</div>
+    <div class="love-announcement-track" aria-label="Hongera Fatina, sasa kilichobaki kama unampenda mpenzi wako mfate na umkumbatie na umkiss na umwambie unampenda">
+      <span>✨ Hongera Fatina, sasa kilichobaki kama unampenda mpenzi wako mfate na umkumbatie na umkiss na umwambie unampenda. ❤️💋🌹</span>
+      <span aria-hidden="true">✨ Hongera Fatina, sasa kilichobaki kama unampenda mpenzi wako mfate na umkumbatie na umkiss na umwambie unampenda. ❤️💋🌹</span>
+    </div>
+  </section>
+
  <footer>Iliyotengenezwa kwa upendo ❤️ kutoka kwa Braison kwenda kwa Fatina.</footer>
 </div>
 <script>
